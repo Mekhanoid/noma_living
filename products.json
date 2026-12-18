@@ -1,0 +1,4375 @@
+[
+  {
+    "id": "sofas-01",
+    "category": "sofas",
+    "name": "Cloud Sofa",
+    "price": 1345,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": true
+  },
+  {
+    "id": "sofas-02",
+    "category": "sofas",
+    "name": "Linea Sofa",
+    "price": 1400,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": true
+  },
+  {
+    "id": "sofas-03",
+    "category": "sofas",
+    "name": "Forma Sofa",
+    "price": 1455,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": true
+  },
+  {
+    "id": "sofas-04",
+    "category": "sofas",
+    "name": "Lounge Sofa",
+    "price": 1510,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-05",
+    "category": "sofas",
+    "name": "Modular Sofa",
+    "price": 1565,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-06",
+    "category": "sofas",
+    "name": "Cloud Sofa 06",
+    "price": 1620,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-07",
+    "category": "sofas",
+    "name": "Linea Sofa 07",
+    "price": 1675,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-08",
+    "category": "sofas",
+    "name": "Forma Sofa 08",
+    "price": 1730,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-09",
+    "category": "sofas",
+    "name": "Lounge Sofa 09",
+    "price": 1290,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-10",
+    "category": "sofas",
+    "name": "Modular Sofa 10",
+    "price": 1345,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-11",
+    "category": "sofas",
+    "name": "Cloud Sofa 11",
+    "price": 1400,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-12",
+    "category": "sofas",
+    "name": "Linea Sofa 12",
+    "price": 1455,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-13",
+    "category": "sofas",
+    "name": "Forma Sofa 13",
+    "price": 1510,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-14",
+    "category": "sofas",
+    "name": "Lounge Sofa 14",
+    "price": 1565,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-15",
+    "category": "sofas",
+    "name": "Modular Sofa 15",
+    "price": 1620,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-16",
+    "category": "sofas",
+    "name": "Cloud Sofa 16",
+    "price": 1675,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-17",
+    "category": "sofas",
+    "name": "Linea Sofa 17",
+    "price": 1730,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-18",
+    "category": "sofas",
+    "name": "Forma Sofa 18",
+    "price": 1290,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-19",
+    "category": "sofas",
+    "name": "Lounge Sofa 19",
+    "price": 1345,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-20",
+    "category": "sofas",
+    "name": "Modular Sofa 20",
+    "price": 1400,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofas-21",
+    "category": "sofas",
+    "name": "Cloud Sofa 21",
+    "price": 1455,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Solid hardwood frame, high-resilience foam and a soft woven upholstery.",
+      "Массив дерева, упругая пена и мягкая тканевая обивка.",
+      "Mustahkam yog‘och karkas, elastik ko‘pik va yumshoq mato qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-01",
+    "category": "beds",
+    "name": "Haven Bed",
+    "price": 1820,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": true
+  },
+  {
+    "id": "beds-02",
+    "category": "beds",
+    "name": "Luna Bed",
+    "price": 1875,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": true
+  },
+  {
+    "id": "beds-03",
+    "category": "beds",
+    "name": "Forma Bed",
+    "price": 1930,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": true
+  },
+  {
+    "id": "beds-04",
+    "category": "beds",
+    "name": "Serene Bed",
+    "price": 1490,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-05",
+    "category": "beds",
+    "name": "Oak Bed",
+    "price": 1545,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-06",
+    "category": "beds",
+    "name": "Haven Bed 06",
+    "price": 1600,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-07",
+    "category": "beds",
+    "name": "Luna Bed 07",
+    "price": 1655,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-08",
+    "category": "beds",
+    "name": "Forma Bed 08",
+    "price": 1710,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-09",
+    "category": "beds",
+    "name": "Serene Bed 09",
+    "price": 1765,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-10",
+    "category": "beds",
+    "name": "Oak Bed 10",
+    "price": 1820,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-11",
+    "category": "beds",
+    "name": "Haven Bed 11",
+    "price": 1875,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-12",
+    "category": "beds",
+    "name": "Luna Bed 12",
+    "price": 1930,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-13",
+    "category": "beds",
+    "name": "Forma Bed 13",
+    "price": 1490,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-14",
+    "category": "beds",
+    "name": "Serene Bed 14",
+    "price": 1545,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-15",
+    "category": "beds",
+    "name": "Oak Bed 15",
+    "price": 1600,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-16",
+    "category": "beds",
+    "name": "Haven Bed 16",
+    "price": 1655,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-17",
+    "category": "beds",
+    "name": "Luna Bed 17",
+    "price": 1710,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-18",
+    "category": "beds",
+    "name": "Forma Bed 18",
+    "price": 1765,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-19",
+    "category": "beds",
+    "name": "Serene Bed 19",
+    "price": 1820,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-20",
+    "category": "beds",
+    "name": "Oak Bed 20",
+    "price": 1875,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "beds-21",
+    "category": "beds",
+    "name": "Haven Bed 21",
+    "price": 1930,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ],
+      [
+        "Moss",
+        "#73745c"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A calm, durable design with a supportive frame and refined upholstery.",
+      "Спокойный дизайн, прочный каркас и аккуратная обивка.",
+      "Sokin dizayn, mustahkam karkas va sifatli qoplama."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-01",
+    "category": "chairs",
+    "name": "Milo Chair",
+    "price": 500,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": true
+  },
+  {
+    "id": "chairs-02",
+    "category": "chairs",
+    "name": "Cove Chair",
+    "price": 555,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": true
+  },
+  {
+    "id": "chairs-03",
+    "category": "chairs",
+    "name": "Arco Chair",
+    "price": 610,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": true
+  },
+  {
+    "id": "chairs-04",
+    "category": "chairs",
+    "name": "Lounge Chair",
+    "price": 665,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-05",
+    "category": "chairs",
+    "name": "Nora Chair",
+    "price": 720,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-06",
+    "category": "chairs",
+    "name": "Milo Chair 06",
+    "price": 775,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-07",
+    "category": "chairs",
+    "name": "Cove Chair 07",
+    "price": 830,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-08",
+    "category": "chairs",
+    "name": "Arco Chair 08",
+    "price": 390,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-09",
+    "category": "chairs",
+    "name": "Lounge Chair 09",
+    "price": 445,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-10",
+    "category": "chairs",
+    "name": "Nora Chair 10",
+    "price": 500,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-11",
+    "category": "chairs",
+    "name": "Milo Chair 11",
+    "price": 555,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-12",
+    "category": "chairs",
+    "name": "Cove Chair 12",
+    "price": 610,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-13",
+    "category": "chairs",
+    "name": "Arco Chair 13",
+    "price": 665,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-14",
+    "category": "chairs",
+    "name": "Lounge Chair 14",
+    "price": 720,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-15",
+    "category": "chairs",
+    "name": "Nora Chair 15",
+    "price": 775,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-16",
+    "category": "chairs",
+    "name": "Milo Chair 16",
+    "price": 830,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-17",
+    "category": "chairs",
+    "name": "Cove Chair 17",
+    "price": 390,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-18",
+    "category": "chairs",
+    "name": "Arco Chair 18",
+    "price": 445,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-19",
+    "category": "chairs",
+    "name": "Lounge Chair 19",
+    "price": 500,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-20",
+    "category": "chairs",
+    "name": "Nora Chair 20",
+    "price": 555,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "chairs-21",
+    "category": "chairs",
+    "name": "Milo Chair 21",
+    "price": 610,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A balanced silhouette designed for everyday comfort and lasting use.",
+      "Сбалансированная форма для ежедневного комфорта.",
+      "Har kungi qulaylik uchun yaratilgan ixcham va mustahkam shakl."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-01",
+    "category": "tables",
+    "name": "Sculpt Table",
+    "price": 1075,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": true
+  },
+  {
+    "id": "tables-02",
+    "category": "tables",
+    "name": "Noma Table",
+    "price": 1130,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": true
+  },
+  {
+    "id": "tables-03",
+    "category": "tables",
+    "name": "Oak Table",
+    "price": 690,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": true
+  },
+  {
+    "id": "tables-04",
+    "category": "tables",
+    "name": "Forma Table",
+    "price": 745,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-05",
+    "category": "tables",
+    "name": "Riva Table",
+    "price": 800,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-06",
+    "category": "tables",
+    "name": "Sculpt Table 06",
+    "price": 855,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-07",
+    "category": "tables",
+    "name": "Noma Table 07",
+    "price": 910,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-08",
+    "category": "tables",
+    "name": "Oak Table 08",
+    "price": 965,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-09",
+    "category": "tables",
+    "name": "Forma Table 09",
+    "price": 1020,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-10",
+    "category": "tables",
+    "name": "Riva Table 10",
+    "price": 1075,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-11",
+    "category": "tables",
+    "name": "Sculpt Table 11",
+    "price": 1130,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-12",
+    "category": "tables",
+    "name": "Noma Table 12",
+    "price": 690,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-13",
+    "category": "tables",
+    "name": "Oak Table 13",
+    "price": 745,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-14",
+    "category": "tables",
+    "name": "Forma Table 14",
+    "price": 800,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-15",
+    "category": "tables",
+    "name": "Riva Table 15",
+    "price": 855,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-16",
+    "category": "tables",
+    "name": "Sculpt Table 16",
+    "price": 910,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-17",
+    "category": "tables",
+    "name": "Noma Table 17",
+    "price": 965,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-18",
+    "category": "tables",
+    "name": "Oak Table 18",
+    "price": 1020,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-19",
+    "category": "tables",
+    "name": "Forma Table 19",
+    "price": 1075,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-20",
+    "category": "tables",
+    "name": "Riva Table 20",
+    "price": 1130,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "tables-21",
+    "category": "tables",
+    "name": "Sculpt Table 21",
+    "price": 690,
+    "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Carefully finished surfaces and considered proportions for modern spaces.",
+      "Тщательная отделка и выверенные пропорции.",
+      "Puxta ishlov berilgan yuza va uyg‘un proporsiyalar."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-01",
+    "category": "storage",
+    "name": "Linea Cabinet",
+    "price": 1055,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": true
+  },
+  {
+    "id": "storage-02",
+    "category": "storage",
+    "name": "Nora Console",
+    "price": 1110,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": true
+  },
+  {
+    "id": "storage-03",
+    "category": "storage",
+    "name": "Forma Shelf",
+    "price": 1165,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": true
+  },
+  {
+    "id": "storage-04",
+    "category": "storage",
+    "name": "Oak Dresser",
+    "price": 1220,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-05",
+    "category": "storage",
+    "name": "Milo Wardrobe",
+    "price": 1275,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-06",
+    "category": "storage",
+    "name": "Linea Cabinet 06",
+    "price": 1330,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-07",
+    "category": "storage",
+    "name": "Nora Console 07",
+    "price": 890,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-08",
+    "category": "storage",
+    "name": "Forma Shelf 08",
+    "price": 945,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-09",
+    "category": "storage",
+    "name": "Oak Dresser 09",
+    "price": 1000,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-10",
+    "category": "storage",
+    "name": "Milo Wardrobe 10",
+    "price": 1055,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-11",
+    "category": "storage",
+    "name": "Linea Cabinet 11",
+    "price": 1110,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-12",
+    "category": "storage",
+    "name": "Nora Console 12",
+    "price": 1165,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-13",
+    "category": "storage",
+    "name": "Forma Shelf 13",
+    "price": 1220,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-14",
+    "category": "storage",
+    "name": "Oak Dresser 14",
+    "price": 1275,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-15",
+    "category": "storage",
+    "name": "Milo Wardrobe 15",
+    "price": 1330,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-16",
+    "category": "storage",
+    "name": "Linea Cabinet 16",
+    "price": 890,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-17",
+    "category": "storage",
+    "name": "Nora Console 17",
+    "price": 945,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-18",
+    "category": "storage",
+    "name": "Forma Shelf 18",
+    "price": 1000,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-19",
+    "category": "storage",
+    "name": "Oak Dresser 19",
+    "price": 1055,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-20",
+    "category": "storage",
+    "name": "Milo Wardrobe 20",
+    "price": 1110,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "storage-21",
+    "category": "storage",
+    "name": "Linea Cabinet 21",
+    "price": 1165,
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Thoughtful storage with clean lines, practical details and premium finishes.",
+      "Продуманное хранение, лаконичные линии и премиальная отделка.",
+      "Sodda chiziqlar, qulay saqlash va sifatli pardoz."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-01",
+    "category": "lighting",
+    "name": "Aura Lamp",
+    "price": 680,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": true
+  },
+  {
+    "id": "lighting-02",
+    "category": "lighting",
+    "name": "Dome Lamp",
+    "price": 240,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": true
+  },
+  {
+    "id": "lighting-03",
+    "category": "lighting",
+    "name": "Luma Floor Lamp",
+    "price": 295,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": true
+  },
+  {
+    "id": "lighting-04",
+    "category": "lighting",
+    "name": "Orb Pendant",
+    "price": 350,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-05",
+    "category": "lighting",
+    "name": "Forma Light",
+    "price": 405,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-06",
+    "category": "lighting",
+    "name": "Aura Lamp 06",
+    "price": 460,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-07",
+    "category": "lighting",
+    "name": "Dome Lamp 07",
+    "price": 515,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-08",
+    "category": "lighting",
+    "name": "Luma Floor Lamp 08",
+    "price": 570,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-09",
+    "category": "lighting",
+    "name": "Orb Pendant 09",
+    "price": 625,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-10",
+    "category": "lighting",
+    "name": "Forma Light 10",
+    "price": 680,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-11",
+    "category": "lighting",
+    "name": "Aura Lamp 11",
+    "price": 240,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-12",
+    "category": "lighting",
+    "name": "Dome Lamp 12",
+    "price": 295,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-13",
+    "category": "lighting",
+    "name": "Luma Floor Lamp 13",
+    "price": 350,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-14",
+    "category": "lighting",
+    "name": "Orb Pendant 14",
+    "price": 405,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-15",
+    "category": "lighting",
+    "name": "Forma Light 15",
+    "price": 460,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-16",
+    "category": "lighting",
+    "name": "Aura Lamp 16",
+    "price": 515,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-17",
+    "category": "lighting",
+    "name": "Dome Lamp 17",
+    "price": 570,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-18",
+    "category": "lighting",
+    "name": "Luma Floor Lamp 18",
+    "price": 625,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-19",
+    "category": "lighting",
+    "name": "Orb Pendant 19",
+    "price": 680,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-20",
+    "category": "lighting",
+    "name": "Forma Light 20",
+    "price": 240,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "lighting-21",
+    "category": "lighting",
+    "name": "Aura Lamp 21",
+    "price": 295,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "Warm, ambient light with a sculptural form and understated character.",
+      "Мягкий свет, выразительная форма и сдержанный характер.",
+      "Iliq yorug‘lik, nafis shakl va sokin xarakter."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-01",
+    "category": "decor",
+    "name": "Stone Vase",
+    "price": 315,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": true
+  },
+  {
+    "id": "decor-02",
+    "category": "decor",
+    "name": "Arc Mirror",
+    "price": 370,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": true
+  },
+  {
+    "id": "decor-03",
+    "category": "decor",
+    "name": "Soft Rug",
+    "price": 425,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": true
+  },
+  {
+    "id": "decor-04",
+    "category": "decor",
+    "name": "Ceramic Bowl",
+    "price": 480,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-05",
+    "category": "decor",
+    "name": "Object No.",
+    "price": 535,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-06",
+    "category": "decor",
+    "name": "Stone Vase 06",
+    "price": 95,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-07",
+    "category": "decor",
+    "name": "Arc Mirror 07",
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-08",
+    "category": "decor",
+    "name": "Soft Rug 08",
+    "price": 205,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-09",
+    "category": "decor",
+    "name": "Ceramic Bowl 09",
+    "price": 260,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-10",
+    "category": "decor",
+    "name": "Object No. 10",
+    "price": 315,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-11",
+    "category": "decor",
+    "name": "Stone Vase 11",
+    "price": 370,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-12",
+    "category": "decor",
+    "name": "Arc Mirror 12",
+    "price": 425,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-13",
+    "category": "decor",
+    "name": "Soft Rug 13",
+    "price": 480,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-14",
+    "category": "decor",
+    "name": "Ceramic Bowl 14",
+    "price": 535,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-15",
+    "category": "decor",
+    "name": "Object No. 15",
+    "price": 95,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-16",
+    "category": "decor",
+    "name": "Stone Vase 16",
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Linen blend / Solid oak",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-17",
+    "category": "decor",
+    "name": "Arc Mirror 17",
+    "price": 205,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Bouclé / Ash wood",
+    "dimensions": "160 × 85 × 74 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-18",
+    "category": "decor",
+    "name": "Soft Rug 18",
+    "price": 260,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Cotton weave / Walnut",
+    "dimensions": "220 × 92 × 78 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  },
+  {
+    "id": "decor-19",
+    "category": "decor",
+    "name": "Ceramic Bowl 19",
+    "price": 315,
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85",
+    "colors": [
+      [
+        "Ivory",
+        "#e8dfd2"
+      ],
+      [
+        "Sand",
+        "#c9b79e"
+      ],
+      [
+        "Oat",
+        "#b9a58d"
+      ]
+    ],
+    "material": "Premium fabric / Beech",
+    "dimensions": "180 × 90 × 76 cm",
+    "desc": [
+      "A tactile finishing piece selected to bring warmth and character home.",
+      "Деталь, которая добавляет интерьеру тепло и характер.",
+      "Interyerga iliqlik va o‘ziga xoslik qo‘shadigan detal."
+    ],
+    "featured": false
+  }
+]
